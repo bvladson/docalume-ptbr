@@ -1,4 +1,11 @@
-# ERPNext em português de verdade — formatos de impressão da VSB
+# DOCALUME
+
+**Document Engineering & Localization**
+
+> Engenharia documental e localização em pt-BR para o ERPNext v16.
+>
+> **A Vladson Labs Project** · Developed by Vladson Bezerra
+> Participação autoral: Desenvolvimento original dos formatos. Executa sobre ERPNext e Frappe, de terceiros.
 
 Formatos de impressão em pt-BR para **ERPNext v16** (Frappe 16), instalados e ativos em
 `portal.vsbseguranca.com.br` desde **30/09/2026**: Orçamento, Pedido de Venda, Fatura de
